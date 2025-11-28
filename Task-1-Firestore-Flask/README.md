@@ -177,7 +177,6 @@ The Customer collection contains the following fields:
 | created_at | timestamp | Auto | Creation timestamp |
 | updated_at | timestamp | Auto | Last update timestamp |
 
-## Screenshots
 
 ### Customer List
 - View all customers in a responsive table
