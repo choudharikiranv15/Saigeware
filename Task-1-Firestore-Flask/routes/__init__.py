@@ -1,0 +1,7 @@
+"""
+Routes package for Flask-Firestore application.
+"""
+
+from .customer_routes import customer_bp
+
+__all__ = ['customer_bp']
